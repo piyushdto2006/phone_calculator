@@ -1,0 +1,8 @@
+[project]
+name = "my-calculator"
+version = "0.1.0"
+description = "My Python Flet Calculator"
+requires-python = ">=3.9"
+dependencies = [
+    "flet",
+]
